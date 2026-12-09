@@ -1,0 +1,13 @@
+{
+  "name": "prose-style",
+  "owner": { "name": "tlamDson" },
+  "description": "A writing-style skill that removes AI tells and applies your own voice.",
+  "plugins": [
+    {
+      "name": "prose-style",
+      "source": "./",
+      "description": "Make prose Claude drafts for you read like you wrote it, not an AI. Customizable voice profile.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "prose-style",
+  "version": "1.0.0",
+  "description": "Make prose Claude drafts for you read like you wrote it, not an AI: application answers, cover letters, emails, messages, essays. Customizable voice profile.",
+  "author": { "name": "tlamDson" },
+  "repository": "https://github.com/tlamDson/prose-style",
+  "license": "MIT",
+  "keywords": ["writing", "style", "voice", "anti-ai", "humanizer"]
+}
